@@ -1,0 +1,281 @@
+[
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "AddCategory",
+    "RelativePath": "SpendWise/AddCategory",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "SpendWiseAPI.Models.ExpenseCategory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "AddEmployee",
+    "RelativePath": "SpendWise/AddEmployee",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "addEmp",
+        "Type": "SpendWiseAPI.Models.Employee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "AddExpense",
+    "RelativePath": "SpendWise/AddExpense",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "value",
+        "Type": "SpendWiseAPI.Models.Expense",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "DeleteCategory",
+    "RelativePath": "SpendWise/DeleteCategory",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "DeleteEmployee",
+    "RelativePath": "SpendWise/DeleteEmployee",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "DeleteExpense",
+    "RelativePath": "SpendWise/DeleteExpense",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "UpdateCategory",
+    "RelativePath": "SpendWise/UpdateCategory",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "updatedCat",
+        "Type": "SpendWiseAPI.Models.ExpenseCategory",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "UpdateEmployee",
+    "RelativePath": "SpendWise/UpdateEmployee",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "value",
+        "Type": "SpendWiseAPI.Models.Employee",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "UpdateExpense",
+    "RelativePath": "SpendWise/UpdateExpense",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "value",
+        "Type": "SpendWiseAPI.Models.Expense",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "UpdateExpenseStatus",
+    "RelativePath": "SpendWise/UpdateExpenseStatus",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "ViewCategory",
+    "RelativePath": "SpendWise/ViewCategory",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "ViewCategoryId",
+    "RelativePath": "SpendWise/ViewCategoryId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "ViewEmployee",
+    "RelativePath": "SpendWise/ViewEmployee",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "ViewEmployeeId",
+    "RelativePath": "SpendWise/ViewEmployeeId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "ViewExpense",
+    "RelativePath": "SpendWise/ViewExpense",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.SpendWiseController",
+    "Method": "ViewExpenseId",
+    "RelativePath": "SpendWise/ViewExpenseId",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SpendWiseAPI.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[SpendWiseAPI.WeatherForecast, SpendWiseAPI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

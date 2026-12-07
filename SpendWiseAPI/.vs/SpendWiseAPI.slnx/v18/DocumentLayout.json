@@ -1,0 +1,127 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|c:\\users\\namit\\source\\repos\\spendwiseapi\\spendwiseapi\\models\\expensecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|solutionrelative:spendwiseapi\\models\\expensecategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|c:\\users\\namit\\source\\repos\\spendwiseapi\\spendwiseapi\\dataaccess\\spendwisedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|solutionrelative:spendwiseapi\\dataaccess\\spendwisedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|c:\\users\\namit\\source\\repos\\spendwiseapi\\spendwiseapi\\controllers\\spendwisecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|solutionrelative:spendwiseapi\\controllers\\spendwisecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|c:\\users\\namit\\source\\repos\\spendwiseapi\\spendwiseapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|solutionrelative:spendwiseapi\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|c:\\users\\namit\\source\\repos\\spendwiseapi\\spendwiseapi\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|solutionrelative:spendwiseapi\\models\\expense.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|c:\\users\\namit\\source\\repos\\spendwiseapi\\spendwiseapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{547D8086-C1E5-95B1-636B-BFB69D38AC50}|SpendWiseAPI\\SpendWiseAPI.csproj|solutionrelative:spendwiseapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SpendWiseAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Program.cs",
+              "RelativeToolTip": "SpendWiseAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T05:28:43.122Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpendWiseDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\DataAccess\\SpendWiseDBContext.cs",
+              "RelativeDocumentMoniker": "SpendWiseAPI\\DataAccess\\SpendWiseDBContext.cs",
+              "ToolTip": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\DataAccess\\SpendWiseDBContext.cs",
+              "RelativeToolTip": "SpendWiseAPI\\DataAccess\\SpendWiseDBContext.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T13:13:00.59Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Expense.cs",
+              "DocumentMoniker": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Models\\Expense.cs",
+              "RelativeDocumentMoniker": "SpendWiseAPI\\Models\\Expense.cs",
+              "ToolTip": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Models\\Expense.cs",
+              "RelativeToolTip": "SpendWiseAPI\\Models\\Expense.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T12:35:17.743Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "SpendWiseAPI\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Models\\Employee.cs",
+              "RelativeToolTip": "SpendWiseAPI\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T12:35:00.185Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExpenseCategory.cs",
+              "DocumentMoniker": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Models\\ExpenseCategory.cs",
+              "RelativeDocumentMoniker": "SpendWiseAPI\\Models\\ExpenseCategory.cs",
+              "ToolTip": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Models\\ExpenseCategory.cs",
+              "RelativeToolTip": "SpendWiseAPI\\Models\\ExpenseCategory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T12:33:20.313Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SpendWiseController.cs",
+              "DocumentMoniker": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Controllers\\SpendWiseController.cs",
+              "RelativeDocumentMoniker": "SpendWiseAPI\\Controllers\\SpendWiseController.cs",
+              "ToolTip": "C:\\Users\\namit\\source\\repos\\SpendWiseAPI\\SpendWiseAPI\\Controllers\\SpendWiseController.cs",
+              "RelativeToolTip": "SpendWiseAPI\\Controllers\\SpendWiseController.cs",
+              "ViewState": "AgIAAEIBAAAAAAAAAAAwwEgBAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T12:29:54.499Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
